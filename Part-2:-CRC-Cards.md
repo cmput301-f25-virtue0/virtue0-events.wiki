@@ -10,10 +10,10 @@
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Join/leave waiting lists | Event, WaitingList, Invitation, NotificationService |
-| Maintain basic profile (name, email, phone) | Event, WaitingList, Invitation, NotificationService |
-| Accept/decline invitations | Event, WaitingList, Invitation, NotificationService |
-| View events & history | Event, WaitingList, Invitation, NotificationService |
-| Scan QR to open event | Event, WaitingList, Invitation, NotificationService |
+| Maintain basic profile (name, email, phone) |  |
+| Accept/decline invitations |  |
+| View events & history |  |
+| Scan QR to open event |  |
 
 ## Organizer
 | Responsibilities | Collaborators |
