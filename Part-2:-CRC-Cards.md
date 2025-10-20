@@ -1,11 +1,4 @@
-## Events
-
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Hold Event Details (title, capacity, dates/times, location, accessibility notes) | Organizer | 
-| Show Current Status | WaitList | 
-| Manage capacity and expose open/close window | NotificationService |
-
+# User Level Classes
 ## Entrant
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -15,6 +8,7 @@
 | View events & history | NotificationService |
 | Scan QR to open event | Registration |
 |    | CheckIn |
+
 
 ## Organizer
 | Responsibilities | Collaborators |
@@ -35,6 +29,15 @@
 |  | NotificationService |
 |  | Policy |
 
+# Domain Classes
+
+## Events
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Hold Event Details (title, capacity, dates/times, location, accessibility notes) | Organizer | 
+| Show Current Status | WaitList | 
+| Manage capacity and expose open/close window | NotificationService |
+
 
 ## WaitingList
 | Responsibilities | Collaborators |
@@ -44,6 +47,15 @@
 |  | LotteryService |
 |   | Policy |
 
+## Registration
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Represent confirmed reservation | Invitation
+| Release spots and trigger alternative when cancelled| Events
+|          | LotteryService|
+|           | NotificationService|
+
+# Process & Logic Classes
 
 ## LotteryService
 | Responsibilities | Collaborators |
@@ -85,22 +97,15 @@
 | Provide filters to WaitingList and LotteryService | LotteryService
 |   | Entrant |
 
-## Registration
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Represent confirmed reservation | Invitation
-| Release spots and trigger alternative when cancelled| Events
-|          | LotteryService|
-|           | NotificationService|
 
-#DeadLine
+## DeadLine
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Track time window(Expire date) | Invitation |
 | Notify LotteryServce | LotteryService |
 |         | NotificationService |
 
-#CheckIn
+## CheckIn
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Generate QR Code | Events |
