@@ -4,6 +4,50 @@ This page contains users stories that are to be added to the Virtue0 Events app.
 
 ***
 
+### User/Entrant
+Participation & Event Tools
+* Join or leave event waiting lists.
+* Browse and filter available events based on interests or date.
+* View event details and information directly from promotional materials (e.g., QR codes).
+* Sign up for events directly from event detail pages.
+* See total number of entrants currently on each waiting list.
+* Understand the criteria or process used for lottery selection
+* View history of all past event registrations, including results (selected or not selected).
+
+| User Story Code | Description | Priority | Story Points |
+| :------- | :------- | -------- | -------- |
+| US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery). | HIGH | 1 |
+| US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. | HIGH | 1 |
+| US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. | HIGH | 1 |
+| US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event. | HIGH | 1 |
+| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | MED | 1 |
+| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | MED | 1 |
+| US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | MED | 1 |
+| US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app. | MED | 1 |
+| US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile. | MED | 1 |
+| US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not. | MED | 2 |
+| US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. | MED | 2 |
+| US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery). | MED | 1 |
+| US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event. | MED | 1 |
+| US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details. | MED | 1 |
+| US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | LOW | 2 |
+| US 01.02.04 | As an entrant, I want to delete my profile if I no longer wish to use the app. | LOW | 1 |
+| US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins. | LOW | 1 |
+| US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. | LOW | 1 |
+| US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code. | LOW | 1 |
+
+### Organizer
+Participation & Event Tools
+* Join or leave event waiting lists.
+* Browse and filter available events based on interests or date.
+* View event details and information directly from promotional materials (e.g., QR codes).
+* Sign up for events directly from event detail pages.
+* See total number of entrants currently on each waiting list.
+* Understand the criteria or process used for lottery selection
+* View history of all past event registrations, including results (selected or not selected).
+
+| User Story Code | Description | Priority | Story Points |
+| :------- | :------- | -------- | -------- |
 
 ### Administrator
 A series of moderation tools.
