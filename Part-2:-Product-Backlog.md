@@ -16,7 +16,7 @@ Participation & Event Tools
 
 | User Story Code | Description | Priority | Story Points |
 | :------- | :------- | -------- | -------- |
-| US [01.04.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/9) | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery). | HIGH | 1 |
+| [US 01.04.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/9) | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery). | HIGH | 1 |
 | US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. | HIGH | 1 |
 | US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. | HIGH | 1 |
 | US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event. | HIGH | 1 |
