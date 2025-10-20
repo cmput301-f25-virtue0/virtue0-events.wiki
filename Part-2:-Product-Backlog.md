@@ -66,8 +66,13 @@ Event Creation & Management Tools
 | US 02.05.01 |  |  |  |
 | US 02.05.02 |  |  |  |
 | US 02.05.03 |  |  |  |
-| US 02.04.01 |  |  |  |
-| US 02.04.01 |  |  |  |
+| US 02.06.01 |  |  |  |
+| US 02.06.02 |  |  |  |
+| US 02.06.03 |  |  |  |
+| US 02.06.04 |  |  |  |
+| US 02.06.05 |  |  |  |
+| US 02.06.05 |  |  |  |
+| US 02.06.05 |  |  |  |
 
 ### Administrator
 Moderation tools.
