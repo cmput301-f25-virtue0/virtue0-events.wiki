@@ -47,13 +47,14 @@
 | Randomly select N entrants | WaitingList |
 | Draw replacements on decline/expire | Invitation |
 |  | NotificationService |
+|   | Events |
 
 
 ## Invitation
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Represent offer (pending/accepted/declined/expired) | Entrant |
-| Set response deadline | Event |
+| Set response deadline | Events |
 |  | LotteryService |
 |  | NotificationService |
 
@@ -64,3 +65,11 @@
 | Notify winners/losers & cohorts | Entrant |
 | Respect opt-out preferences | Organizer |
 |  | Administrator |
+
+## Policy
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Validate entry (age, residency, prerequisites, other accommodations) | Events |
+| Enforce constraints | WaitingList |
+| Provide filters to WaitingList and LotteryService | LotteryService
+
