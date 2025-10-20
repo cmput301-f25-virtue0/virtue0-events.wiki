@@ -17,18 +17,18 @@ Participation & Event Tools
 | User Story Code | Description | Priority | Story Points |
 | :------- | :------- | -------- | -------- |
 | [US 01.04.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/9) | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery). | HIGH | 1 |
-| US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. | HIGH | 1 |
-| US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. | HIGH | 1 |
-| US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event. | HIGH | 1 |
-| US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not. | MED | 2 |
-| US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. | MED | 2 |
-| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | MED | 1 |
-| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | MED | 1 |
-| US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | MED | 1 |
-| US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app. | MED | 1 |
-| US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile. | MED | 1 |
-| US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery). | MED | 1 |
-| US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event. | MED | 1 |
+| [US 01.05.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/10) | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. | HIGH | 1 |
+| [US 01.05.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/11) | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. | HIGH | 1 |
+| [US 01.05.03](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/12) | As an entrant I want to be able to decline an invitation when chosen to participate in an event. | HIGH | 1 |
+| [US 01.02.03](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/13) | As an entrant, I want to have a history of events I have registered for, whether I was selected or not. | MED | 2 |
+| [US 01.07.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/14) | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. | MED | 2 |
+| [US 01.01.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/15) | As an entrant, I want to join the waiting list for a specific event. | MED | 1 |
+| [US 01.01.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/16) | As an entrant, I want to leave the waiting list for a specific event. | MED | 1 |
+| [US 01.01.03](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/17) | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | MED | 1 |
+| [US 01.02.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/18) | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app. | MED | 1 |
+| [US 01.02.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/19) | As an entrant I want to update information such as name, email and contact information on my profile. | MED | 1 |
+| [US 01.04.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/20) | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery). | MED | 1 |
+| [US 01.05.04](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/21) | As an entrant, I want to know how many total entrants are on the waiting list for an event. | MED | 1 |
 | US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details. | MED | 1 |
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | LOW | 2 |
 | US 01.02.04 | As an entrant, I want to delete my profile if I no longer wish to use the app. | LOW | 1 |
