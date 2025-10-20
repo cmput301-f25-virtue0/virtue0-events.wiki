@@ -87,10 +87,10 @@ Moderation tools.
 | User Story Code | Description | Priority | Story Points |
 | :------- | :------- | -------- | -------- |
 | [US 03.01.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/1) | As an administrator, I want to be able to remove events. | HIGH | 2 |
-| US 03.02.01 | As an administrator, I want to be able to remove profiles. | HIGH | 2 |
-| US 03.03.01 | As an administrator, I want to be able to remove images. | HIGH | 2 |
-| US 03.04.01 | As an administrator, I want to be able to browse events. | HIGH | 2 |
-| US 03.05.01 | As an administrator, I want to be able to browse profiles. | HIGH | 2 |
-| US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. | HIGH | 2 |
-| US 03.07.01 | As an administrator I want to remove organizers that violate app policy. | HIGH | 2 |
-| US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers. | HIGH | 2 |
+| [US 03.02.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/2) | As an administrator, I want to be able to remove profiles. | HIGH | 2 |
+| [US 03.03.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/3) | As an administrator, I want to be able to remove images. | HIGH | 2 |
+| [US 03.04.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/4) | As an administrator, I want to be able to browse events. | HIGH | 2 |
+| [US 03.05.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/5) | As an administrator, I want to be able to browse profiles. | HIGH | 2 |
+| [US 03.06.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/6) | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. | HIGH | 2 |
+| [US 03.07.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/7) | As an administrator I want to remove organizers that violate app policy. | HIGH | 2 |
+| [US 03.08.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/8) | As an administrator, I want to review logs of all notifications sent to entrants by organizers. | HIGH | 2 |
