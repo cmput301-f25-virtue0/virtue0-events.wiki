@@ -29,12 +29,12 @@ Participation & Event Tools
 | [US 01.02.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/19) | As an entrant I want to update information such as name, email and contact information on my profile. | MED | 1 |
 | [US 01.04.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/20) | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery). | MED | 1 |
 | [US 01.05.04](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/21) | As an entrant, I want to know how many total entrants are on the waiting list for an event. | MED | 1 |
-| US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details. | MED | 1 |
-| US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | LOW | 2 |
-| US 01.02.04 | As an entrant, I want to delete my profile if I no longer wish to use the app. | LOW | 1 |
-| US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins. | LOW | 1 |
-| US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. | LOW | 1 |
-| US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code. | LOW | 1 |
+| [US 01.06.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/22) | As an entrant I want to be able to be sign up for an event by from the event details. | MED | 1 |
+| [US 01.01.04](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/23) | As an entrant, I want to filter events based on my interests and availability. | LOW | 2 |
+| [US 01.02.04](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/24) | As an entrant, I want to delete my profile if I no longer wish to use the app. | LOW | 1 |
+| [US 01.04.03](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/25) | As an entrant I want to opt out of receiving notifications from organizers and admins. | LOW | 1 |
+| [US 01.05.05](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/26) | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. | LOW | 1 |
+| [US 01.06.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/27) | As an entrant I want to view event details within the app by scanning the promotional QR code. | LOW | 1 |
 
 ### Organizer
 Event Creation & Management Tools
