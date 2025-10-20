@@ -55,24 +55,25 @@ Event Creation & Management Tools
 
 | User Story Code | Description | Priority | Story Points |
 | :------- | :------- | -------- | -------- |
-| US 02.01.01 |  |  |  |
-| US 02.01.04 |  |  |  |
-| US 02.02.01 |  |  |  |
-| US 02.02.02 |  |  |  |
-| US 02.02.03 |  |  |  |
-| US 02.03.01 |  |  |  |
-| US 02.04.01 |  |  |  |
-| US 02.04.02 |  |  |  |
-| US 02.05.01 |  |  |  |
-| US 02.05.02 |  |  |  |
-| US 02.05.03 |  |  |  |
-| US 02.06.01 |  |  |  |
-| US 02.06.02 |  |  |  |
-| US 02.06.03 |  |  |  |
-| US 02.06.04 |  |  |  |
-| US 02.06.05 |  |  |  |
-| US 02.06.05 |  |  |  |
-| US 02.06.05 |  |  |  |
+| US 02.01.01 | As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. | HIGH | 4 |
+| US 02.05.01 | As an organizer I want to send a notification to chosen entrants to sign up for events (this is the notification that they "won" the lottery). | HIGH | 2 |
+| US 02.07.02 | As an organizer I want to send notifications to all selected entrants. | HIGH | 2 |
+| US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants. | HIGH | 2 |
+| US 02.02.01 | As an organizer, I want to view the list of entrants who joined my event waiting list. | HIGH | 1 |
+| US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event. | HIGH | 1 |
+| US 02.05.03 | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation. | HIGH | 1 |
+| US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply. | HIGH | 1 |
+| US 02.06.03 | As an organizer I want to see a final list of entrants who enrolled for the event. | HIGH | 1 |
+| US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event. | HIGH | 1 |
+| US 02.02.02 | As an organizer, I want to see on a map where entrants joined my event waiting list from. | MED | 2 |
+| US 02.04.01 | As an organizer, I want to upload an event poster to the event details page to provide visual information to entrants. | MED | 2 |
+| US 02.04.02 | As an organizer I want to update an event poster to provide visual information to entrants. | MED | 2 |
+| US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list. | MED | 2 |
+| US 02.01.04 | As an organizer, I want to set a registration period. | MED | 1 |
+| US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants. | MED | 1 |
+| US 02.02.03 | As an organizer, I want to enable or disable the geolocation requirement for my event. | LOW | 1 |
+| US 02.03.01 | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list. | LOW | 1 |
+| US 02.06.05 | As an organizer I want to cancel entrants that did not sign up for the event. | LOW | 1 |
 
 ### Administrator
 Moderation tools.
