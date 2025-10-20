@@ -86,7 +86,7 @@ Moderation tools.
 
 | User Story Code | Description | Priority | Story Points |
 | :------- | :------- | -------- | -------- |
-| US 03.01.01 | As an administrator, I want to be able to remove events. | HIGH | 2 |
+| [US 03.01.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/1) | As an administrator, I want to be able to remove events. | HIGH | 2 |
 | US 03.02.01 | As an administrator, I want to be able to remove profiles. | HIGH | 2 |
 | US 03.03.01 | As an administrator, I want to be able to remove images. | HIGH | 2 |
 | US 03.04.01 | As an administrator, I want to be able to browse events. | HIGH | 2 |
