@@ -37,20 +37,40 @@ Participation & Event Tools
 | US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code. | LOW | 1 |
 
 ### Organizer
-Participation & Event Tools
-* Join or leave event waiting lists.
-* Browse and filter available events based on interests or date.
-* View event details and information directly from promotional materials (e.g., QR codes).
-* Sign up for events directly from event detail pages.
-* See total number of entrants currently on each waiting list.
-* Understand the criteria or process used for lottery selection
-* View history of all past event registrations, including results (selected or not selected).
+Event Creation & Management Tools
+* Create and manage event listings with titles, descriptions, and categories.
+* Upload and update event posters or visual materials.
+* Generate unique promotional QR codes linking directly to event details.
+* Set registration and waitlist periods.
+* Enable or disable geolocation requirements for event participation.
+* Set optional limits on the number of entrants in the waiting list.
+* View and manage lists of entrants (waiting, chosen, cancelled, enrolled).
+* Visualize where entrants joined from on an interactive map.
+* User/entrant randomized selection system
+    * Specify number of users to select
+    * Select replacement users
+* Send notifications to different entrant groups (waiting, chosen, selected, cancelled).
+    * Optionally, enrolled
+* Export final entrant lists in CSV format for record-keeping
 
 | User Story Code | Description | Priority | Story Points |
 | :------- | :------- | -------- | -------- |
+| US 02.01.01 |  |  |  |
+| US 02.01.04 |  |  |  |
+| US 02.02.01 |  |  |  |
+| US 02.02.02 |  |  |  |
+| US 02.02.03 |  |  |  |
+| US 02.03.01 |  |  |  |
+| US 02.04.01 |  |  |  |
+| US 02.04.02 |  |  |  |
+| US 02.05.01 |  |  |  |
+| US 02.05.02 |  |  |  |
+| US 02.05.03 |  |  |  |
+| US 02.04.01 |  |  |  |
+| US 02.04.01 |  |  |  |
 
 ### Administrator
-A series of moderation tools.
+Moderation tools.
 * Must be able to remove events, profiles, images, organizers
     * This can be a simple admin-only delete button
 * Must be able to browse events, profiles, uploaded images, and logs of all notifications sent to entrants by organizers
