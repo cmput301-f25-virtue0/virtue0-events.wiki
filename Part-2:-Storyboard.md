@@ -1,13 +1,12 @@
 # Part 2: Storyboard
 ## Storyboard: Administrator Navigation
-<img width="584" height="534" alt="Admin Storyboard" src="https://github.com/user-attachments/assets/b49e3426-3485-41f2-988b-2bdbbf254796" />
-
+<img width="752" height="534" alt="Screenshot (723)" src="https://github.com/user-attachments/assets/3f573266-fef6-4d7b-8640-bb865a4e1605" />
 
 ***
 ## Storyboard: Organizer Navigation
-<img width="962" height="534" alt="Organizer Storyboard" src="https://github.com/user-attachments/assets/cbc2141c-e44e-4311-aeef-43aa83fc325c" />
+<img width="950" height="540" alt="Screenshot (724)" src="https://github.com/user-attachments/assets/a5aac774-a134-401a-9ae8-b27fb6e56351" />
 
 ***
 
 ## Storyboard: Entrant Navigation
-<img width="962" height="534" alt="Entrant Storyboard" src="https://github.com/user-attachments/assets/ee75dc8a-4615-4179-a1c7-0a5caa1190f4" />
+<img width="950" height="580" alt="Screenshot (726)" src="https://github.com/user-attachments/assets/a2435dc8-41ed-4580-b62f-a03b2221afb1" />
