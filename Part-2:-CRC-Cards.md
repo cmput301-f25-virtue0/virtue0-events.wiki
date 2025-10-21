@@ -9,7 +9,7 @@
 | Scan QR to open event | Registration |
 | Delete profile from system  | CheckIn |
 | Sign up for event directly from event details |  |
-| Scan promotional QR | CheckIn |
+| Scan promotional QR |  |
 
 
 ## Organizer
