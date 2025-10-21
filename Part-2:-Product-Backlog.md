@@ -70,7 +70,7 @@ Event Creation & Management Tools
 | [US 02.04.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/40) | As an organizer I want to update an event poster to provide visual information to entrants. | MED | 2 |
 | [US 02.07.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/41) | As an organizer I want to send notifications to all entrants on the waiting list. | MED | 2 |
 | [US 02.01.04](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/42) | As an organizer, I want to set a registration period. | MED | 1 |
-| [[US 02.06.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/43) | As an organizer I want to see a list of all the cancelled entrants. | MED | 1 |
+| [US 02.06.02](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/43) | As an organizer I want to see a list of all the cancelled entrants. | MED | 1 |
 | [US 02.02.03](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/44) | As an organizer, I want to enable or disable the geolocation requirement for my event. | LOW | 1 |
 | [US 02.03.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/45) | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list. | LOW | 1 |
 | [US 02.06.05](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/46) | As an organizer I want to cancel entrants that did not sign up for the event. | LOW | 1 |
