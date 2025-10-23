@@ -23,3 +23,4 @@ Welcome to team virtue0 wiki!
 * part 2:
   * [CRC Cards](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-CRC-Cards)
   * [Story Board](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-Storyboard)
+  * [Product Backlog](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-Product-Backlog)
