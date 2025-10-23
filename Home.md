@@ -15,11 +15,14 @@ Welcome to team virtue0 wiki!
 
 # Meetings
 ***
+* [Meeting 1](url)
+* [Meeting 2](url)
 
 
 # Project Milestones
 ***
 * part 1:
+  * [team.txt](https://github.com/cmput301-f25-virtue0/virtue0-events/blob/main/doc/team.txt)
 * part 2:
   * [CRC Cards](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-CRC-Cards)
   * [Story Board](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-Storyboard)
