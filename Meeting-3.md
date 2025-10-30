@@ -23,4 +23,5 @@ Update and divide up tasks to work on before the next meeting:
   - QR code
   - Administrator
   - Filter
+- UML diagrams https://drive.google.com/file/d/1jf2uTeCX_cd-2TTWUxHNbJpvACnnFU5N/view?usp=sharing
 
