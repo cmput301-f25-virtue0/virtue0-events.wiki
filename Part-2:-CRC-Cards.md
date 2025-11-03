@@ -50,36 +50,7 @@
 
 
 
-## WaitingList
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Track interested entrants | Events |
-| Provide entrant count | Entrant |
-|  | LotteryService |
-|   | Policy |
-
-## Registration
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Represent confirmed reservation | Invitation
-| Release spots and trigger alternative when cancelled| Events |
-| Generate final entrant list | LotteryService|
-|           | NotificationService|
-|    | Organizer |
-
 # Process & Logic Classes
-
-## LotteryService
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Randomly select N entrants | WaitingList |
-| Draw replacements on decline/expire | Invitation |
-| Notify entrants of results| NotificationService |
-| Apply rules for fairness and eligibility | Events |
-| Update registration list after confirmation| DeadLine |
-|   | Policy |
-|   | Registration |
-
 
 ## Invitation
 | Responsibilities | Collaborators |
@@ -92,7 +63,7 @@
 |   | Registration |
 
 
-## NotificationService
+## Notification
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Notify winners/losers & cohorts | Entrant |
@@ -100,14 +71,6 @@
 | Send cancellation and reminder messages | Administrator |
 |  | DeadLine |
 |   | Registration |
-
-## Policy
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Validate entry (age, residency, prerequisites, other accommodations) | Events |
-| Enforce fairness constraints | WaitingList |
-| Provide filters to WaitingList and LotteryService | LotteryService
-|   | Entrant |
 
 
 ## DeadLine
@@ -117,8 +80,4 @@
 | Notify LotteryServce | LotteryService |
 |         | NotificationService |
 
-## CheckIn
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Read and Validate QR code | Events |
-| Timestamp attendance | Registration |
+
