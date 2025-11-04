@@ -8,7 +8,6 @@
 | View events & history | Notification |
 | Delete profile from system | Event |
 
-
 ## Organizer
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -33,8 +32,6 @@
 | Review all notifications sent by organizers | Notification |
 | Oversee user deletion and moderation actions |  |
 
-# Domain Classes
-
 ## Events
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -43,10 +40,6 @@
 | Manage capacity and expose open/close window | Notification |
 | Track entrant participation and cancellation | Deadline |
 | Do lottery | |
-
-
-
-# Process & Logic Classes
 
 ## Invitation
 | Responsibilities | Collaborators |
@@ -62,19 +55,10 @@
 | | Events |
 |  | Notification |
 
-
 ## Notification
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Notify winners/losers & cohorts | Entrant |
 | Respect opt-out preferences | Organizer |
 | Send cancellation and reminder messages | Administrator |
-
-
-## DeadLine
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Track time window(Expire date) | Event |
-| Notify LotteryServce | Entrant |
-
 
