@@ -1,4 +1,3 @@
-# User Level Classes
 ## Entrant
 | Responsibilities | Collaborators |
 | :--- | :--- |
