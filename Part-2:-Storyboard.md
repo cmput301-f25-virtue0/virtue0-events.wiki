@@ -1,12 +1,12 @@
 # Part 2: Storyboard
 ## Storyboard: Administrator Navigation
-<img width="752" height="534" alt="Screenshot (723)" src="https://github.com/user-attachments/assets/3f573266-fef6-4d7b-8640-bb865a4e1605" />
+<img width="566" height="426" alt="Project Part 2-Page-4 drawio" src="https://github.com/user-attachments/assets/de44c1dc-271b-425b-bac5-5451cfa2cdd9" />
 
 ***
 ## Storyboard: Organizer Navigation
-<img width="950" height="540" alt="Screenshot (724)" src="https://github.com/user-attachments/assets/a5aac774-a134-401a-9ae8-b27fb6e56351" />
+<img width="936" height="516" alt="Project Part 2-Page-3 drawio" src="https://github.com/user-attachments/assets/3e59874a-c212-4912-8fe6-918caa1ef4ec" />
 
 ***
 
 ## Storyboard: Entrant Navigation
-<img width="950" height="580" alt="Screenshot (726)" src="https://github.com/user-attachments/assets/a2435dc8-41ed-4580-b62f-a03b2221afb1" />
+<img width="885" height="568" alt="Project Part 2-Page-2 drawio" src="https://github.com/user-attachments/assets/29786f9c-9491-4b91-ac17-f147d95ca4e0" />
