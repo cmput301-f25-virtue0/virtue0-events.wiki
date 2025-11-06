@@ -18,6 +18,7 @@ Welcome to team virtue0 wiki!
 * [Meeting 1](url)
 * [Meeting 2](url)
 * [Meeting 3](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Meeting-3)
+* [Meeting 4](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Meeting-4)
 
 
 # Project Milestones
