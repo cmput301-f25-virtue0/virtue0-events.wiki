@@ -15,10 +15,8 @@ Welcome to team virtue0 wiki!
 
 # Meetings
 ***
-* [Meeting 1](url)
-* [Meeting 2](url)
-* [Meeting 3](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Meeting-3)
-* [Meeting 4](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Meeting-4)
+* [Group Meeting Log](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Group-Meeting-Log)
+
 
 
 # Project Milestones
@@ -29,3 +27,5 @@ Welcome to team virtue0 wiki!
   * [CRC Cards](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-CRC-Cards)
   * [Story Board](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-Storyboard)
   * [Product Backlog](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-Product-Backlog)
+
+* part 3:
