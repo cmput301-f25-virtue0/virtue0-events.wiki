@@ -21,11 +21,14 @@ Welcome to team virtue0 wiki!
 
 # Project Milestones
 ***
-* part 1:
+* Part 1:
   * [team.txt](https://github.com/cmput301-f25-virtue0/virtue0-events/blob/main/doc/team.txt)
-* part 2:
+* Part 2:
   * [CRC Cards](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-CRC-Cards)
   * [Story Board](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-Storyboard)
   * [Product Backlog](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-2:-Product-Backlog)
 
-* part 3:
+* Part 3:
+  * [Addressing Feedback for Part 2](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-3-%E2%80%90-Feedback-from-part-2)
+  * [UML Diagram](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-3:-UML-Diagram)
+  * [Product Backlog](url)
