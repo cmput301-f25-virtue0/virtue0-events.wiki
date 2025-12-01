@@ -38,3 +38,24 @@ Moderation tools.
 | [US 03.03.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/3) | As an administrator, I want to be able to remove images. | HIGH | 2 |
 | [US 03.07.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/7) | As an administrator I want to remove organizers that violate app policy. | HIGH | 2 |
 | [US 03.08.01](https://github.com/cmput301-f25-virtue0/virtue0-events/issues/8) | As an administrator, I want to review logs of all notifications sent to entrants by organizers. | HIGH | 2 |
+
+# Final Sprint Task Allocation
+
+## **Backend & Database**
+* **Kai:** Storing/Retrieving images from database, Pagination.
+* **Katie:** Images and Notifications.
+
+## **Feature Implementation**
+* **Daniel:** Admin Profile, Entrant Delete functionality.
+* **Katie:** Admin delete functionality.
+* **Liam:** Organizer Google Maps functionality.
+* **Felix:** QR Code, Organizer Lists, Filter functionality.
+* **Mehran:** Filter functionality.
+
+## **Documentation & Design**
+* **Daniel:** GitHub Wiki.
+* **Mehran:** UML, Javadocs documentation
+* **Katie:** Javadocs documentation
+* **Liam:** Storyboard update
+* **Kai:** Code Documentation
+* **Felix:** Code Documentation
