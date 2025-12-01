@@ -32,3 +32,8 @@ Welcome to team virtue0 wiki!
   * [Addressing Feedback for Part 2](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-3-%E2%80%90-Feedback-from-part-2)
   * [UML Diagram](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-3:-UML-Diagram)
   * [Product Backlog](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-3-%E2%80%90-Product-Backlog)
+
+* Part 4:
+  * [Addressing Feedback for Part 3](https://github.com/cmput301-f25-virtue0/virtue0-events/wiki/Part-4-%E2%80%90-Addressing-Feedback)
+  * [UML Diagram](url)
+  * [Product Backlog and Spring Planning](url)
